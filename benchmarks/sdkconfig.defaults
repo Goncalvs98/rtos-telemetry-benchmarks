@@ -1,0 +1,15 @@
+CONFIG_IDF_TARGET="esp32"
+
+# Clock e RTOS
+CONFIG_ESP_DEFAULT_CPU_FREQ_MHZ_240=y
+CONFIG_FREERTOS_HZ=1000
+
+# Otimização obrigatória para medições reais de latência (-O2)
+CONFIG_COMPILER_OPTIMIZATION_PERF=y
+
+# Isolamento de rede no Core 0
+CONFIG_ESP_WIFI_TASK_PINNED_TO_CORE_0=y
+CONFIG_LWIP_TCPIP_TASK_AFFINITY_CPU0=y
+
+# Reduz ruído de log durante a coleta de 4.096 amostras
+CONFIG_LOG_DEFAULT_LEVEL_WARN=y

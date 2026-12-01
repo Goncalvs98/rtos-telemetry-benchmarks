@@ -53,3 +53,19 @@ dkms.conf
 
 # debug information files
 *.dwo
+
+# ESP-IDF build artifacts
+build/
+sdkconfig
+sdkconfig.old
+managed_components/
+
+# Python / tools
+__pycache__/
+*.pyc
+.venv/
+
+# IDE / OS
+.vscode/.browse.c_cpp.db*
+.vscode
+.DS_Store
